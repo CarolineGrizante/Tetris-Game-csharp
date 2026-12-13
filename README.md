@@ -4,7 +4,7 @@ Um clássico jogo de Tetris desenvolvido em C# utilizando Windows Forms. O jogo 
 
 ---
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - Peças clássicas (I, O, T, L, J, S, Z)
 - Rotação e movimentação com teclado
@@ -15,7 +15,7 @@ Um clássico jogo de Tetris desenvolvido em C# utilizando Windows Forms. O jogo 
 
 ---
 
-## 🕹️ Controles
+## Controles
 
 - ⬅️ Seta Esquerda – Move a peça para a esquerda  
 - ➡️ Seta Direita – Move a peça para a direita  
@@ -25,7 +25,7 @@ Um clássico jogo de Tetris desenvolvido em C# utilizando Windows Forms. O jogo 
 
 ---
 
-## 📸 Capturas de Tela
+## Capturas de Tela
 
 <img src="ImagesTetris/Tetris-1.png" width="800"/> 
 <img src="ImagesTetris/Tetris-2.png" width="800"/>
