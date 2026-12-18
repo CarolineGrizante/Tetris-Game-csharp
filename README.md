@@ -35,7 +35,7 @@ Um clássico jogo de Tetris desenvolvido em C# utilizando Windows Forms. O jogo 
 
 ---
 
-## 🧩 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - C#
 - Windows Forms (WinForms)
@@ -43,7 +43,7 @@ Um clássico jogo de Tetris desenvolvido em C# utilizando Windows Forms. O jogo 
 
 ---
 
-## 🔧 Como Executar
+## Como Executar
 
 1. Clone o repositório:
 
