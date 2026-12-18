@@ -1,4 +1,4 @@
-<h1 align="center">🎮 Tetris Game in C# 🎮</h1>
+<h1 align="center">🎮 Tetris Game 🎮</h1>
 
 <p align="center">
   A classic Tetris game built in C# using Windows Forms. Features traditional mechanics, keyboard controls, score tracking, and progressive speed increase as levels advance.
